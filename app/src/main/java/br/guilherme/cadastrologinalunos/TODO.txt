@@ -1,0 +1,6 @@
+Lista de coisas pra fazer:
+
+- (DONE) Configurar o tema escuro
+- (DONE) Implementar o Alert Dialog pra quando clicar no esqueci a senha pra dizer "Contatar o admistrador"
+- Implementar a logica do recycleview da mesma maneira e fazer o botão login mostrar os usuários com uma lista
+- Implementar a logica de permitir apenas usuários que estão cadastrados para que a lista seja mostrada

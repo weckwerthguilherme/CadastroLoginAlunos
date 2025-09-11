@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cor_de_fundo">#141D2E</color>
+    <color name="cor_texto_primario">#FFFFFF</color>
+    <color name="cor_botao_fundo">#1C2852</color>
+    <color name="cor_logo_fundo">#2E2E2E</color>
+</resources>
