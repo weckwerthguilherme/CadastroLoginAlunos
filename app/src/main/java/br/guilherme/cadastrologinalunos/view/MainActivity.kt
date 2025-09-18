@@ -52,8 +52,8 @@ class MainActivity : AppCompatActivity(R.layout.activity_main) {
 
             val usuario = Usuario(email, senha)
             usuarioDao.adiccionarUsuario(usuario)
-            edtLogin.text.clear()
-            edtSenha.text.clear()
+            //edtLogin.text.clear()
+            //edtSenha.text.clear()
 
         }
 
