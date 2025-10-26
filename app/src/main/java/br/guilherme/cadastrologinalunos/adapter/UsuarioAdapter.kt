@@ -12,6 +12,9 @@ class UsuarioAdapter(private val usuarios: List<Usuario>):
     RecyclerView.Adapter<UsuarioAdapter.ViewHolder>(){
     class ViewHolder(itemView: View) : RecyclerView.ViewHolder(itemView) {
         val txvUsuario: TextView = itemView.findViewById(R.id.txv_usuario)
+        val txvNome: TextView = itemView.findViewById(R.id.txv_nome)
+        val txvCel: TextView = itemView.findViewById(R.id.txv_cel)
+        val txvIdade: TextView = itemView.findViewById(R.id.txv_idadde)
     }
 
     override fun onCreateViewHolder(
@@ -26,6 +29,9 @@ class UsuarioAdapter(private val usuarios: List<Usuario>):
     override fun onBindViewHolder(holder: UsuarioAdapter.ViewHolder, position: Int) {
         val usuario = usuarios[position]
         holder.txvUsuario.text = usuario.emailUsuario
+        holder.txvNome.text = usuario.nomeUsuario
+        holder.txvCel.text = usuario.celUsuario
+        holder.txvIdade.text = usuario.idadeUsuario.toString()
     }
 
     override fun getItemCount(): Int {

@@ -43,18 +43,25 @@ class MainActivity : AppCompatActivity(R.layout.activity_main) {
         }
 
         btnCadastrar.setOnClickListener {
-            val email = edtLogin.text.toString()
-            val senha = edtSenha.text.toString()
-            if (email.isBlank() || senha.isBlank()) { //Validação pra impedir campos vazios
-                Toast.makeText(this, "Por favor, preencha todos os campos", Toast.LENGTH_SHORT).show()
-                return@setOnClickListener // Interrompe a execução do clique aqui
-            }
 
-            val usuario = Usuario(email, senha)
-            usuarioDao.adiccionarUsuario(usuario)
+            val intent = Intent(this, CadastroActivity::class.java)
+            startActivity(intent)
             edtLogin.text.clear()
             edtSenha.text.clear()
 
+
+        //            val email = edtLogin.text.toString()
+//            val senha = edtSenha.text.toString()
+//            if (email.isBlank() || senha.isBlank()) { //Validação pra impedir campos vazios
+//                Toast.makeText(this, "Por favor, preencha todos os campos", Toast.LENGTH_SHORT).show()
+//                return@setOnClickListener // Interrompe a execução do clique aqui
+//            }
+//
+//            val usuario = Usuario(email, senha)
+//            usuarioDao.adiccionarUsuario(usuario)
+//            edtLogin.text.clear()
+//            edtSenha.text.clear()
+//
         }
 
         btnLogin.setOnClickListener {
